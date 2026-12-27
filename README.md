@@ -1,5 +1,7 @@
 # ExpenseFlow
 
+**[Live Demo](https://tracksexpense.netlify.app/)**
+
 ExpenseFlow is a frontend expense tracker built with React and TypeScript. Add purchases by hand or import a CSV, then filter by month and category to see how your spending changes over time.
 
 ## Try it in a minute
