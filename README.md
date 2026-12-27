@@ -43,4 +43,4 @@ The preview shows which rows are ready to save and flags rows with errors or dup
 
 ## Built with
 
-The app uses React, TypeScript, and Vite, with Tailwind CSS for styling, Base UI for dialogs, and React Hook Form for validation. The chart, totals, and expense list all use the same filtered data, so they stay in sync when you change a filter or edit an expense.
+The app uses React, TypeScript, and Vite, with Tailwind CSS for styling, shadcn/ui dialogs built on Base UI, and React Hook Form for validation. The chart, totals, and expense list all use the same filtered data, so they stay in sync when you change a filter or edit an expense.
